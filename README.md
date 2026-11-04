@@ -20,7 +20,7 @@ I'm a third-year **Mechanical Engineering** student at the **Indian Institute of
 
 | ⚙ **Engineer** | ◈ **Compute** | ▲ **Consult** |
 |:--|:--|:--|
-| Propulsion, structures and machines, sized from first principles and modelled in SolidWorks / Fusion 360 | Parametric sweeps, simulations and data pipelines in MATLAB and Python | Six Sigma, business cases and NGO strategy as founding president of **180 Degrees Consulting IIPE** |
+| Propulsion, structures and machines, sized from first principles and modelled in SolidWorks / Fusion 360 | Parametric sweeps, simulations and data pipelines in MATLAB and Python | Six Sigma, business cases and NGO strategy as President of **180 Degrees Consulting IIPE** |
 
 - 🚀 Presenting a paper on a **spiral-vane pintle injector** at **NCCS, December 2026**
 - 🏭 Interned at **SEC Industries** (aerospace hardware), **BSERC** (def-space tech) and **NHPC** (hydropower O&M)
@@ -89,7 +89,7 @@ I'm a third-year **Mechanical Engineering** student at the **Indian Institute of
 
 ### 🏅 Leadership
 
-- **Founding President**, 180 Degrees Consulting IIPE: pro-bono strategy work for NGOs
+- **President** (promoted from Founding Director), 180 Degrees Consulting IIPE: pro-bono strategy work for NGOs
 - **Social Welfare Secretary**, IIPE & **NSS Student In-charge** (2025–26)
 - **Co-founder**, Sattva Quizzing Club, IIPE · **National Finalist**, Socionnovate
 
