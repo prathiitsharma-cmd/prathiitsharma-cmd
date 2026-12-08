@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Designing+rocket+injectors+and+UAV+launchers;Modelling+them+in+MATLAB+and+Python;Turning+the+numbers+into+decisions" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Designing+rocket+injectors,+UAV+launchers+and+AUVs;Modelling+them+in+MATLAB+and+Python;Turning+the+numbers+into+decisions" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -16,15 +16,11 @@
 
 ### 👋 About me
 
-I'm a third-year **Mechanical Engineering** student at the **Indian Institute of Petroleum and Energy (IIPE)**, Visakhapatnam. I work where three things meet:
+I'm a **Mechanical Engineering** student at the **Indian Institute of Petroleum and Energy (IIPE)**, Visakhapatnam. I like taking a problem from first principles to something that can be built, and my work spans three areas:
 
 | ⚙ **Engineer** | ◈ **Compute** | ▲ **Consult** |
 |:--|:--|:--|
-| Propulsion, structures and machines, sized from first principles and modelled in SolidWorks / Fusion 360 | Parametric sweeps, simulations and data pipelines in MATLAB and Python | Six Sigma, business cases and NGO strategy as President of **180 Degrees Consulting IIPE** |
-
-- 🚀 Presenting a paper on a **spiral-vane pintle injector** at **NCCS, December 2026**
-- 🏭 Interned at **SEC Industries** (aerospace hardware), **BSERC** (def-space tech) and **NHPC** (hydropower O&M)
-- 🌱 Currently learning: FEA and CFD workflows, operations research, Python for engineering
+| Propulsion, underwater robotics, structures and machines, designed in SolidWorks, Fusion 360 and code-driven CAD | Parametric sweeps, simulations and data pipelines in MATLAB and Python | Six Sigma process improvement, business cases and strategy |
 
 ---
 
@@ -33,26 +29,26 @@ I'm a third-year **Mechanical Engineering** student at the **Indian Institute of
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🌊 <a href="https://github.com/prathiitsharma-cmd/NEER-1-AUV">NEER-1 AUV</a></h4>
+      <p>Open-frame 8-thruster underwater vehicle, built as code-driven CAD: one parameter file regenerates the assembly, DXF cut files, checks and engineering report. 15.8 kg, +0.9 kg net buoyancy, full 6-DOF. Team project for the AUV-IITB CAD Challenge.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/build123d-1f2937?style=flat-square" /> <img src="https://img.shields.io/badge/CAD-3a6fb7?style=flat-square" /> <img src="https://img.shields.io/badge/Robotics-1f2937?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
       <h4>🚀 <a href="https://github.com/prathiitsharma-cmd/Pintle-Injector-Re-Design">Pintle Injector Re-Design</a></h4>
       <p>Throttleable spiral-vane manifold for a LOX/LCH4 pintle injector, inspired by Francis-turbine spiral casings. Sized in MATLAB against a NASA CEA design point (O/F 3.2, 750 N, 20 bar).</p>
-      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/NASA%20CEA-1f2937?style=flat-square" /> <img src="https://img.shields.io/badge/SolidWorks-E2231A?style=flat-square" /> <img src="https://img.shields.io/badge/status-paper%20accepted-34d399?style=flat-square" />
+      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/NASA%20CEA-1f2937?style=flat-square" /> <img src="https://img.shields.io/badge/SolidWorks-E2231A?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🛩 <a href="https://github.com/prathiitsharma-cmd/UAV-Pneumatic-Launcher">UAV Pneumatic Launcher</a></h4>
       <p>Catapult launcher sized from a 396-point sweep of launch angle × UAV mass. Governing case 20 kg @ 15° → 125 mm ISO 6431 bore, buckling FoS 5.5, all 396 conditions verified.</p>
       <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Pneumatics-1f2937?style=flat-square" /> <img src="https://img.shields.io/badge/ISO%20sizing-1f2937?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/prathiitsharma-cmd/Six-Sigma-Invoicing">Six Sigma Invoicing</a></h4>
       <p>Six Sigma (DMAIC) case on supplier invoice errors. Python pipeline searching 25,599 solution combinations with 20,000 Monte Carlo runs → hybrid plan with a 90% error cut and 9-month payback (base case).</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" /> <img src="https://img.shields.io/badge/Six%20Sigma-fbbf24?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/prathiitsharma-cmd/prathiitsharma-cmd.github.io">Portfolio website</a></h4>
-      <p>My site: a Three.js particle cloud that morphs between a gear, a neural net and a rising chart, one shape per theme of my work. No build step, plain HTML/CSS/JS.</p>
-      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
     </td>
   </tr>
 </table>
@@ -86,12 +82,6 @@ I'm a third-year **Mechanical Engineering** student at the **Indian Institute of
 <img src="https://img.shields.io/badge/Monte%20Carlo-risk-22d3ee?style=for-the-badge&labelColor=05070d" />
 
 ---
-
-### 🏅 Leadership
-
-- **President** (promoted from Founding Director), 180 Degrees Consulting IIPE: pro-bono strategy work for NGOs
-- **Social Welfare Secretary**, IIPE & **NSS Student In-charge** (2025–26)
-- **Co-founder**, Sattva Quizzing Club, IIPE · **National Finalist**, Socionnovate
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prathiitsharma-cmd&label=Profile%20views&color=22d3ee&style=flat-square" alt="Profile views" />
